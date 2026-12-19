@@ -2,11 +2,13 @@ package com.qaportfolio.ui;
 
 import com.microsoft.playwright.Route;
 import com.qaportfolio.ui.pages.AdminLoginPage;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+@Tag("ui")
 class AdminLoginPageTest extends BaseUiTest {
 
     @ParameterizedTest
