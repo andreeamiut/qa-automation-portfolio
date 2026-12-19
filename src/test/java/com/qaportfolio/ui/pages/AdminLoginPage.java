@@ -25,7 +25,8 @@ public class AdminLoginPage {
         page.locator("#username").fill(username);
         page.locator("#password").fill(password);
         return page.waitForResponse(
-                response -> response.url().contains("/api/auth/login"),
+                response -> response.url().contains("/ui-api/auth/login")
+                        && response.request().method().equals("POST"),
                 () -> page.locator("#doLogin").click()
         ).status();
     }
